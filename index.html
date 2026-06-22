@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Gerador de Senhas Seguras</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main class="container">
+    <section class="card">
+      <div class="header">
+        <div class="icone">🔐</div>
+        <h1>Gerador de Senhas</h1>
+        <p>Crie senhas aleatórias e seguras de acordo com sua necessidade.</p>
+      </div>
+
+      <div class="senha-area">
+        <input id="senha" type="text" readonly placeholder="Sua senha aparecerá aqui" />
+        <button id="copiar" class="btn-secundario" type="button">Copiar</button>
+      </div>
+
+      <p id="mensagem" class="mensagem"></p>
+
+      <div class="configuracoes">
+        <div class="grupo">
+          <label for="tamanho">Tamanho da senha: <span id="valorTamanho">12</span></label>
+          <input id="tamanho" type="range" min="6" max="32" value="12" />
+        </div>
+
+        <div class="grupo checkbox-grid">
+          <label>
+            <input id="maiusculas" type="checkbox" checked />
+            Letras maiúsculas
+          </label>
+
+          <label>
+            <input id="minusculas" type="checkbox" checked />
+            Letras minúsculas
+          </label>
+
+          <label>
+            <input id="numeros" type="checkbox" checked />
+            Números
+          </label>
+
+          <label>
+            <input id="simbolos" type="checkbox" />
+            Símbolos
+          </label>
+        </div>
+      </div>
+
+      <div class="forca-box">
+        <div class="forca-topo">
+          <span>Força da senha</span>
+          <strong id="textoForca">Média</strong>
+        </div>
+        <div class="barra">
+          <div id="barraForca" class="barra-preenchida media"></div>
+        </div>
+        <p id="dicaForca" class="dica">Use números, símbolos e mais caracteres para deixar a senha mais forte.</p>
+      </div>
+
+      <button id="gerar" class="btn-principal" type="button">Gerar nova senha</button>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>

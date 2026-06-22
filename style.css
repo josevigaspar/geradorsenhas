@@ -1,0 +1,223 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+body {
+  min-height: 100vh;
+  background: linear-gradient(135deg, #07172f, #0b3b66);
+  color: #ffffff;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 20px;
+}
+
+.container {
+  width: 100%;
+  max-width: 520px;
+}
+
+.card {
+  background: #0d2442;
+  border: 1px solid #1d5a91;
+  border-radius: 18px;
+  padding: 28px;
+  box-shadow: 0 18px 40px rgba(0, 0, 0, 0.35);
+}
+
+.header {
+  text-align: center;
+  margin-bottom: 24px;
+}
+
+.icone {
+  font-size: 38px;
+  margin-bottom: 10px;
+}
+
+.header h1 {
+  font-size: 28px;
+  margin-bottom: 8px;
+}
+
+.header p {
+  color: #b8cbe0;
+  font-size: 15px;
+  line-height: 1.5;
+}
+
+.senha-area {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 8px;
+}
+
+#senha {
+  flex: 1;
+  background: #06162b;
+  color: #ffffff;
+  border: 1px solid #2476ba;
+  border-radius: 10px;
+  padding: 14px;
+  font-size: 18px;
+  outline: none;
+}
+
+#senha::placeholder {
+  color: #7f9fbd;
+}
+
+button {
+  border: none;
+  border-radius: 10px;
+  cursor: pointer;
+  font-weight: bold;
+  transition: 0.2s;
+}
+
+button:hover {
+  transform: translateY(-1px);
+  opacity: 0.92;
+}
+
+.btn-secundario {
+  background: #1d5a91;
+  color: white;
+  padding: 0 16px;
+}
+
+.mensagem {
+  min-height: 20px;
+  color: #8fe3ff;
+  font-size: 14px;
+  margin-bottom: 14px;
+}
+
+.configuracoes {
+  background: #102e52;
+  border: 1px solid #1b5b91;
+  border-radius: 14px;
+  padding: 18px;
+  margin-bottom: 18px;
+}
+
+.grupo {
+  margin-bottom: 18px;
+}
+
+.grupo:last-child {
+  margin-bottom: 0;
+}
+
+.grupo label {
+  display: block;
+  color: #e8f4ff;
+  font-size: 15px;
+  margin-bottom: 10px;
+}
+
+#valorTamanho {
+  font-weight: bold;
+  color: #8fe3ff;
+}
+
+input[type="range"] {
+  width: 100%;
+  cursor: pointer;
+}
+
+.checkbox-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 10px;
+}
+
+.checkbox-grid label {
+  background: #071c35;
+  border: 1px solid #244b73;
+  border-radius: 10px;
+  padding: 10px;
+  margin: 0;
+  cursor: pointer;
+}
+
+.checkbox-grid input {
+  margin-right: 6px;
+}
+
+.forca-box {
+  margin-bottom: 18px;
+}
+
+.forca-topo {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 8px;
+  font-size: 15px;
+}
+
+.barra {
+  width: 100%;
+  height: 12px;
+  background: #06162b;
+  border-radius: 999px;
+  overflow: hidden;
+}
+
+.barra-preenchida {
+  height: 100%;
+  width: 50%;
+  border-radius: 999px;
+  transition: 0.3s;
+}
+
+.fraca {
+  width: 30%;
+  background: #ff5c5c;
+}
+
+.media {
+  width: 60%;
+  background: #ffd84d;
+}
+
+.forte {
+  width: 100%;
+  background: #41d17d;
+}
+
+.dica {
+  color: #b8cbe0;
+  font-size: 13px;
+  margin-top: 8px;
+  line-height: 1.4;
+}
+
+.btn-principal {
+  width: 100%;
+  background: #008cff;
+  color: white;
+  padding: 15px;
+  font-size: 16px;
+}
+
+@media (max-width: 480px) {
+  .card {
+    padding: 20px;
+  }
+
+  .senha-area {
+    flex-direction: column;
+  }
+
+  .btn-secundario {
+    padding: 12px;
+  }
+
+  .checkbox-grid {
+    grid-template-columns: 1fr;
+  }
+}
